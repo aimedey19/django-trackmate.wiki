@@ -8,7 +8,7 @@ This document outlines the future roadmap and upcoming features for Django Track
 - ✅ Improve request logging efficiency
 - ✅ Optimize database queries for better performance
 - ✅ Add detailed logging configuration settings
-- ⏱️ Track request execution time and performance metrics
+- ✅ Track request execution time and performance metrics
 
 ### Phase 2: UI & Dashboard (Q2 2025)
 - 🖥️ Build an admin panel for log visualization
@@ -29,7 +29,7 @@ This document outlines the future roadmap and upcoming features for Django Track
 - 🚀 Enhance execution time tracking with ML-based insights
 
 ## Upcoming Features ✨
-- ⏳ Track request execution time and response size
+- 🖥️ Build an admin panel for log visualization
 
 ## Contributing 🤝
 Have ideas for new features? Submit a feature request or contribute to development on GitHub!
